@@ -48,8 +48,8 @@ Checkpoint 5: Full app functionality, updated poll results page, design choices 
 ### Final Product 
 
 1. Links
-   * [code](https://github.com/zadelacerda/Multipoll) 
-   * [readme](https://github.com/zadelacerda/Multipoll/blob/master/README.md)
+   1. [code](https://github.com/zadelacerda/Multipoll) 
+   1. [readme](https://github.com/zadelacerda/Multipoll/blob/master/README.md)
 
 1. MVC Design Pattern 
    1. Model - Category, Controller, Element, Group, Poll, User, and UserInfo.java
