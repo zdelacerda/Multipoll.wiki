@@ -1,21 +1,58 @@
 # Multipoll 
 
-CSCI 412 Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
+CSCI 412: Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
 ### Authors
 * Zephren de la Cerda - delacez@wwu.edu
 * Andrew Strong - stronga3@wwu.edu
-* Mikel Bresko - 
+* Mikel Bresko - mikel1br@gmail.com
+### [GitHub](https://github.com/zadelacerda/Multipoll)
 
 
 ### Description
-1. Purpose
-2. Features (ex: database, multiple screens, menu, graphics, gogole maps, sensor, etc)
+1. The **purpose** of Multipoll is to help people make group decisions by creating polls and voting on them with their phones
+2. **Features** 
+   * Multiple Screens - Menu Bar - Google Firebase Storage - Animations - Voice-enabled Command - Google Maps - Fragments
 3. Names and web addresses of 8 apps we analyzed, give summary of app analysis
+   1. [SurveyMonkey](https://www.surveymonkey.com/)
+   2. [SurveyJunkie](https://www.surveyjunkie.com/)
+   3. [Pollscape](https://pollscape-d2b4b.firebaseapp.com/)
+   4. [Pollie](https://www.pollie.app/)
+   5. [Doodle Poll](https://doodle.com/make-a-poll)
+   6. [Poll for iMessage](https://apps.apple.com/us/app/polls-for-imessage/id1142329922)
 
 ### App Evolution (pictures and description of checkpoints)
+Checkpoint 1: 
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint1.png)
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint1.2.png)
+
+Checkpoint 2: 
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint2.png)
+
+Checkpoint 3: 
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint3.png)
+
+Checkpoint 4: 
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint4.png)
+
+Checkpoint 5:
+
+
 
 ### Final Product (explain MVC, pictures, link to code, readme.md)
-
+1. MVC Design Pattern (see code)[https://github.com/zadelacerda/Multipoll]
+   1. Model - Category, Controller, Element, Group, Poll, User, and UserInfo.java
+   2. View - all the xml files in our res/layout folder
+   3. Controller - ChooseGroup/Category/Element.java, DatabaseController.java, Friend/GroupsSelected.java, NewFriends/Groups.java, PollResults.java, SignIn/Up.java 
 ### Video 
 
+(video)[videolink.com]
+
 ### Future Work
+* Poll settings page
+* Group chat page
+* User authentication
+* Friend/Group Requests
