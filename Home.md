@@ -24,37 +24,39 @@ CSCI 412: Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
 '''give summary of app analysis'''
 
 ### App Evolution (pictures and description of checkpoints)
-Checkpoint 1: 
+Checkpoint 1: Planning stage, basic skeleton of view was made
 
 ![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint1.png)
 ![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint1.2.png)
 
-Checkpoint 2: 
+Checkpoint 2: Basic components added to most pages
 
 ![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint2.png)
 
-Checkpoint 3: 
+Checkpoint 3: Pages linked, database setup started, added some base functionality
 
 ![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint3.png)
 
-Checkpoint 4: 
+Checkpoint 4: Database setup complete, live values are displayed on pages, pages are complete
 
 ![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint4.png)
 
-Checkpoint 5:
+Checkpoint 5: Full app functionality, updated poll results page, design choices fluid through the app
 
 
 
 ### Final Product 
 
-[see code](https://github.com/zadelacerda/Multipoll) 
-
-[readme](https://github.com/zadelacerda/Multipoll/blob/master/README.md)
+1. Links
+   * [code](https://github.com/zadelacerda/Multipoll) 
+   * [readme](https://github.com/zadelacerda/Multipoll/blob/master/README.md)
 
 1. MVC Design Pattern 
    1. Model - Category, Controller, Element, Group, Poll, User, and UserInfo.java
    2. View - all the xml files in our res/layout folder
    3. Controller - ChooseGroup/Category/Element.java, DatabaseController.java, Friend/GroupsSelected.java, NewFriends/Groups.java, PollResults.java, SignIn/Up.java 
+1. Features
+
 
 (pictures)[checkpoint5]
 ### Video 
@@ -66,3 +68,4 @@ Checkpoint 5:
 * Group chat page
 * User authentication
 * Friend/Group Requests
+* Multiple votes and data visualization options
