@@ -1,6 +1,6 @@
 # Multipoll 
 
-CSCI 412 - Winter 2020 - Dr. Shameem Ahmed
+CSCI 412 Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
 ### Authors
 * Zephren de la Cerda - delacez@wwu.edu
 * Andrew Strong - stronga3@wwu.edu
