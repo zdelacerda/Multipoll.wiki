@@ -1,7 +1,7 @@
 # Multipoll 
 
 CSCI 412 - Winter 2020 - Dr. Shameem Ahmed
-## Authors
+### Authors
 * Zephren de la Cerda - delacez@wwu.edu
 * Andrew Strong - stronga3@wwu.edu
 * Mikel Bresko - 
