@@ -20,7 +20,7 @@ CSCI 412: Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
    4. [Pollie](https://www.pollie.app/)
    5. [Doodle Poll](https://doodle.com/make-a-poll)
    6. [Poll for iMessage](https://apps.apple.com/us/app/polls-for-imessage/id1142329922)
-
+- The apps we analyzed had aspects to them that made using them easy and convenient, without being too complicated.
 
    All of the apps we reviewed had similar functionality on creating and voting for polls, however none of them had the ability to create a group and invite specific people to them, which was what we envisioned for our app. So we had to grab the best features from each app and then come up with our own ideas to create the product we have today.
 
