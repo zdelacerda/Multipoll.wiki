@@ -12,7 +12,7 @@ CSCI 412: Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
 ### Description
 1. The **purpose** of Multipoll is to help people make group decisions by creating polls and voting on them with their phones
 2. **Features** 
-   * Multiple Screens - Menu Bar - Google Firebase Storage - Animations - Voice-enabled Command - Google Maps - Fragments
+   * Multiple Screens - Menu Bar - Google Firebase Storage - Animations - Voice-enabled Command - Google Maps (GPS location + Searching of unique places - Fragments
 3. Apps we analyzed
    1. [SurveyMonkey](https://www.surveymonkey.com/)
    2. [SurveyJunkie](https://www.surveyjunkie.com/)
@@ -20,6 +20,7 @@ CSCI 412: Mobile Device Programming - Winter 2020 - Dr. Shameem Ahmed
    4. [Pollie](https://www.pollie.app/)
    5. [Doodle Poll](https://doodle.com/make-a-poll)
    6. [Poll for iMessage](https://apps.apple.com/us/app/polls-for-imessage/id1142329922)
+
 
    All of the apps we reviewed had similar functionality on creating and voting for polls, however none of them had the ability to create a group and invite specific people to them, which was what we envisioned for our app. So we had to grab the best features from each app and then come up with our own ideas to create the product we have today.
 
@@ -41,7 +42,7 @@ Checkpoint 4: Database setup complete, live values are displayed on pages, pages
 
 ![](https://github.com/zadelacerda/Multipoll/blob/master/images/checkpoint4.png)
 
-Checkpoint 5: Full app functionality, updated poll results page, design choices fluid through the app
+Checkpoint 5: Full app functionality, updated poll results page, design choices fluid through the app, successful implementation.
 
 
 
