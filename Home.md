@@ -58,7 +58,7 @@ Checkpoint 5: Full app functionality, updated poll results page, design choices 
    3. Controller - ChooseGroup/Category/Element.java, DatabaseController.java, Friend/GroupsSelected.java, NewFriends/Groups.java, PollResults.java, SignIn/Up.java 
 1. Features
 
-
+()
 (pictures)[checkpoint5]
 ### Video 
 
