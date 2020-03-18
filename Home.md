@@ -70,7 +70,7 @@ Checkpoint 5: Full app functionality, updated poll results page, design choices 
 
 ### Video 
 
-![video](https://www.youtube.com/watch?v=y7pyGIubvpI&feature=youtu.be)
+[video](https://www.youtube.com/watch?v=y7pyGIubvpI&feature=youtu.be)
 
 ### Future Work
 * Poll settings page
