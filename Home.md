@@ -44,9 +44,9 @@ Checkpoint 4: Database setup complete, live values are displayed on pages, pages
 
 Checkpoint 5: Full app functionality, updated poll results page, design choices fluid through the app, successful implementation.
 
-![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141915.png =100x20)
-![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141902.png =100x20)
-![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141843.png =100x20)
+
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot%20from%202020-03-18%2013-50-53.png)
 
 
 ### Final Product 
@@ -61,17 +61,13 @@ Checkpoint 5: Full app functionality, updated poll results page, design choices 
    3. Controller - ChooseGroup/Category/Element.java, DatabaseController.java, Friend/GroupsSelected.java, NewFriends/Groups.java, PollResults.java, SignIn/Up.java 
 1. Features
 
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141843.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-142011.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141937.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141928.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141925.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141915.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141911.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141902.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141855.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141851.png]
-()[https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot_20200317-141843.png]
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot%20from%202020-03-18%2013-55-26.png)
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot%20from%202020-03-18%2013-54-44.png)
+
+![](https://github.com/zadelacerda/Multipoll/blob/master/images/Screenshot%20from%202020-03-18%2013-50-53.png)
+
+
 ### Video 
 
 (video)[https://www.youtube.com/watch?v=y7pyGIubvpI&feature=youtu.be]
